@@ -1,0 +1,7 @@
+detected_at,campaign_id,date,metric,actual_value,expected_value,z_score,severity,status
+2026-03-22T21:28:06.321727,CAMP_0008,2024-04-30,spend_usd,2960.78,2424.54,2.016,medium,open
+2026-03-22T21:28:06.327598,CAMP_0011,2024-06-29,spend_usd,205.08,162.47,2.133,medium,open
+2026-03-22T21:28:06.328045,CAMP_0011,2024-07-12,spend_usd,205.36,162.47,2.147,medium,open
+2026-03-22T21:28:06.329760,CAMP_0012,2024-05-22,spend_usd,3713.98,4836.99,-2.017,medium,open
+2026-03-22T21:28:06.397497,CAMP_0037,2024-04-03,spend_usd,1857.56,1499.09,2.045,medium,open
+2026-03-22T21:28:06.398620,CAMP_0037,2024-05-09,spend_usd,1852.72,1499.09,2.017,medium,open

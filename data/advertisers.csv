@@ -1,0 +1,11 @@
+advertiser_id,advertiser_name,industry,tier,account_manager,contract_start
+Advertiser_01,Advertiser 01,travel,enterprise,AM_04,2023-06-03
+Advertiser_02,Advertiser 02,travel,enterprise,AM_04,2023-04-23
+Advertiser_03,Advertiser 03,entertainment,enterprise,AM_02,2023-01-31
+Advertiser_04,Advertiser 04,restaurants,enterprise,AM_04,2023-09-11
+Advertiser_05,Advertiser 05,grocery,smb,AM_05,2023-05-09
+Advertiser_06,Advertiser 06,restaurants,smb,AM_02,2023-10-31
+Advertiser_07,Advertiser 07,entertainment,enterprise,AM_04,2023-01-25
+Advertiser_08,Advertiser 08,travel,smb,AM_05,2023-07-23
+Advertiser_09,Advertiser 09,entertainment,smb,AM_05,2023-05-28
+Advertiser_10,Advertiser 10,travel,mid-market,AM_02,2023-05-03

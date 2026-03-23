@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-03-22T21:29:18.861654",
+  "date_range": {
+    "start": "2024-01-01",
+    "end": "2024-09-02"
+  },
+  "total_campaigns": 40,
+  "total_impressions": 4167396308,
+  "total_clicks": 144743991,
+  "total_conversions": 12886648,
+  "total_spend_usd": 3639904.54,
+  "total_revenue_usd": 340747258.59,
+  "avg_ctr": 0.0349,
+  "avg_cvr": 0.0898,
+  "avg_roas": 95.3493,
+  "top_campaign_roas": "CAMP_0036"
+}
