@@ -1,6 +1,5 @@
 # Uber Ads Analytics & Automation Portfolio
-**Author:** Ankita Urade  
-**Role Target:** Sr. Data Analyst — Uber Ads  
+
 **Stack:** Python · SQL · Flask · Chart.js · SQLite / BigQuery-compatible
 
 ---
